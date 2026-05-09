@@ -196,7 +196,7 @@ public class SistemaVentas {
             return;
         }
 
-        boolean registrada = ventas.registrarVenta(new Venta(cliente, producto, cantidadVendida));
+        boolean registrada = ventas.RegistrarVenta(new Venta(cliente, producto, cantidadVendida));
         if (registrada) {
             System.out.println("Venta registrada correctamente.");
         } else {
